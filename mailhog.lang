@@ -1,0 +1,181 @@
+[zh-cn]
+name = "MailHog"
+auth = "明日晴"
+descript = "面向 TOS 7 的开发/测试邮件收件箱，捕获 SMTP 邮件并在 Web UI 查看。"
+release_note = "1.0.1-1：TOS Docker 正式版。"
+important = "MIT License，源码：https://github.com/mailhog/MailHog"
+
+[zh-hk]
+name = "MailHog"
+auth = "明日晴"
+descript = "面向 TOS 7 的開發/測試郵件收件箱，擷取 SMTP 郵件並在 Web UI 檢視。"
+release_note = "1.0.1-1：TOS Docker 正式版。"
+important = "MIT License，原始碼：https://github.com/mailhog/MailHog"
+
+[en-us]
+name = "MailHog"
+auth = "明日晴"
+descript = "SMTP test inbox for TOS 7: capture mail and inspect it in a web UI."
+release_note = "1.0.1-1: TOS Docker release."
+important = "MIT License, source: https://github.com/mailhog/MailHog"
+
+[ko-kr]
+name = "MailHog"
+auth = "明日晴"
+descript = "SMTP test inbox for TOS 7: capture mail and inspect it in a web UI."
+release_note = "1.0.1-1: TOS Docker release."
+important = "MIT License, source: https://github.com/mailhog/MailHog"
+
+[ja-jp]
+name = "MailHog"
+auth = "明日晴"
+descript = "SMTP test inbox for TOS 7: capture mail and inspect it in a web UI."
+release_note = "1.0.1-1: TOS Docker release."
+important = "MIT License, source: https://github.com/mailhog/MailHog"
+
+[de-de]
+name = "MailHog"
+auth = "明日晴"
+descript = "SMTP test inbox for TOS 7: capture mail and inspect it in a web UI."
+release_note = "1.0.1-1: TOS Docker release."
+important = "MIT License, source: https://github.com/mailhog/MailHog"
+
+[fr-fr]
+name = "MailHog"
+auth = "明日晴"
+descript = "SMTP test inbox for TOS 7: capture mail and inspect it in a web UI."
+release_note = "1.0.1-1: TOS Docker release."
+important = "MIT License, source: https://github.com/mailhog/MailHog"
+
+[it-it]
+name = "MailHog"
+auth = "明日晴"
+descript = "SMTP test inbox for TOS 7: capture mail and inspect it in a web UI."
+release_note = "1.0.1-1: TOS Docker release."
+important = "MIT License, source: https://github.com/mailhog/MailHog"
+
+[es-es]
+name = "MailHog"
+auth = "明日晴"
+descript = "SMTP test inbox for TOS 7: capture mail and inspect it in a web UI."
+release_note = "1.0.1-1: TOS Docker release."
+important = "MIT License, source: https://github.com/mailhog/MailHog"
+
+[hu-hu]
+name = "MailHog"
+auth = "明日晴"
+descript = "SMTP test inbox for TOS 7: capture mail and inspect it in a web UI."
+release_note = "1.0.1-1: TOS Docker release."
+important = "MIT License, source: https://github.com/mailhog/MailHog"
+
+[pl-pl]
+name = "MailHog"
+auth = "明日晴"
+descript = "SMTP test inbox for TOS 7: capture mail and inspect it in a web UI."
+release_note = "1.0.1-1: TOS Docker release."
+important = "MIT License, source: https://github.com/mailhog/MailHog"
+
+[tr-tr]
+name = "MailHog"
+auth = "明日晴"
+descript = "SMTP test inbox for TOS 7: capture mail and inspect it in a web UI."
+release_note = "1.0.1-1: TOS Docker release."
+important = "MIT License, source: https://github.com/mailhog/MailHog"
+
+[ru-ru]
+name = "MailHog"
+auth = "明日晴"
+descript = "SMTP test inbox for TOS 7: capture mail and inspect it in a web UI."
+release_note = "1.0.1-1: TOS Docker release."
+important = "MIT License, source: https://github.com/mailhog/MailHog"
+
+[pt-pt]
+name = "MailHog"
+auth = "明日晴"
+descript = "SMTP test inbox for TOS 7: capture mail and inspect it in a web UI."
+release_note = "1.0.1-1: TOS Docker release."
+important = "MIT License, source: https://github.com/mailhog/MailHog"
+
+[cs-cz]
+name = "MailHog"
+auth = "明日晴"
+descript = "SMTP test inbox for TOS 7: capture mail and inspect it in a web UI."
+release_note = "1.0.1-1: TOS Docker release."
+important = "MIT License, source: https://github.com/mailhog/MailHog"
+
+[da-dk]
+name = "MailHog"
+auth = "明日晴"
+descript = "SMTP test inbox for TOS 7: capture mail and inspect it in a web UI."
+release_note = "1.0.1-1: TOS Docker release."
+important = "MIT License, source: https://github.com/mailhog/MailHog"
+
+[nl-nl]
+name = "MailHog"
+auth = "明日晴"
+descript = "SMTP test inbox for TOS 7: capture mail and inspect it in a web UI."
+release_note = "1.0.1-1: TOS Docker release."
+important = "MIT License, source: https://github.com/mailhog/MailHog"
+
+[nb-no]
+name = "MailHog"
+auth = "明日晴"
+descript = "SMTP test inbox for TOS 7: capture mail and inspect it in a web UI."
+release_note = "1.0.1-1: TOS Docker release."
+important = "MIT License, source: https://github.com/mailhog/MailHog"
+
+[sv-se]
+name = "MailHog"
+auth = "明日晴"
+descript = "SMTP test inbox for TOS 7: capture mail and inspect it in a web UI."
+release_note = "1.0.1-1: TOS Docker release."
+important = "MIT License, source: https://github.com/mailhog/MailHog"
+
+[el-gr]
+name = "MailHog"
+auth = "明日晴"
+descript = "SMTP test inbox for TOS 7: capture mail and inspect it in a web UI."
+release_note = "1.0.1-1: TOS Docker release."
+important = "MIT License, source: https://github.com/mailhog/MailHog"
+
+[ro-ro]
+name = "MailHog"
+auth = "明日晴"
+descript = "SMTP test inbox for TOS 7: capture mail and inspect it in a web UI."
+release_note = "1.0.1-1: TOS Docker release."
+important = "MIT License, source: https://github.com/mailhog/MailHog"
+
+[th-th]
+name = "MailHog"
+auth = "明日晴"
+descript = "SMTP test inbox for TOS 7: capture mail and inspect it in a web UI."
+release_note = "1.0.1-1: TOS Docker release."
+important = "MIT License, source: https://github.com/mailhog/MailHog"
+
+[vi-vn]
+name = "MailHog"
+auth = "明日晴"
+descript = "SMTP test inbox for TOS 7: capture mail and inspect it in a web UI."
+release_note = "1.0.1-1: TOS Docker release."
+important = "MIT License, source: https://github.com/mailhog/MailHog"
+
+[id-id]
+name = "MailHog"
+auth = "明日晴"
+descript = "SMTP test inbox for TOS 7: capture mail and inspect it in a web UI."
+release_note = "1.0.1-1: TOS Docker release."
+important = "MIT License, source: https://github.com/mailhog/MailHog"
+
+[ar-sa]
+name = "MailHog"
+auth = "明日晴"
+descript = "SMTP test inbox for TOS 7: capture mail and inspect it in a web UI."
+release_note = "1.0.1-1: TOS Docker release."
+important = "MIT License, source: https://github.com/mailhog/MailHog"
+
+[he-il]
+name = "MailHog"
+auth = "明日晴"
+descript = "SMTP test inbox for TOS 7: capture mail and inspect it in a web UI."
+release_note = "1.0.1-1: TOS Docker release."
+important = "MIT License, source: https://github.com/mailhog/MailHog"
