@@ -1,7 +1,7 @@
 # MailHog for TOS 7 · Docker application
 
 TOS 7 Docker application package for [MailHog](https://github.com/mailhog/MailHog)
-1.0.1 (package version `1.0.1-1`). App Center installs it through DockerEngine
+1.0.1 (package version `1.0.1-2`). App Center installs it through DockerEngine
 and runs the upstream `mailhog/mailhog:v1.0.1` image.
 
 ## What it does
